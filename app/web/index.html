@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JARVIS · Дуу хоолой</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/voice.js" type="module"></script>
+</head>
+<body>
+  <main>
+    <h1>Текстийг дуу хоолой болгох</h1>
+    <form id="speech-form">
+      <label for="text">Уншуулах текст</label>
+      <textarea id="text" rows="5" maxlength="1200" required>Сайн байна уу? Өнөөдөр ямар ажил хийх вэ?</textarea>
+      <label for="voice">Хоолой</label>
+      <select id="voice" required></select>
+      <button id="generate" type="submit" disabled>Урсгалаар тоглуулах</button>
+      <button id="generate-wav" type="submit" disabled>Бүтэн WAV үүсгэх</button>
+      <button id="cancel" type="button" disabled>Цуцлах</button>
+    </form>
+    <p id="status" role="status">Хоолой бэлтгэж байна…</p>
+    <div id="result" hidden>
+      <audio id="audio" controls aria-label="Үүсгэсэн дуу"></audio>
+      <a id="download" download="jarvis-speech.wav">WAV татах</a>
+    </div>
+  </main>
+</body>
+</html>

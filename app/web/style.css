@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; font: 1rem/1.55 system-ui, sans-serif; }
+body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem; }
+h1 { font-size: 1.65rem; line-height: 1.2; }
+label { display: block; margin-top: 1rem; font-weight: 600; }
+textarea, select, button { font: inherit; padding: .45rem .65rem; }
+textarea, audio { display: block; box-sizing: border-box; width: 100%; }
+button { margin: .6rem .2rem; }
+#download { display: inline-block; margin-top: .6rem; }
+#download[hidden] { display: none; }
